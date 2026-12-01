@@ -1,4 +1,4 @@
-#[Ngeonpetch Dechma](/)
+
 # My Profile
 
 ## ข้อมูลทั่วไป
