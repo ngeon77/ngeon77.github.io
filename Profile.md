@@ -4,6 +4,7 @@
 ## ข้อมูลทั่วไป
 
 - ชื่อ: Ngeonpetch Dechma
+- ชื่อเล่น ngeon
 - GitHub: [ngeon77](https://github.com/ngeon77)
 
 ## เกี่ยวกับฉัน
