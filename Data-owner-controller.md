@@ -1,6 +1,6 @@
 
 
-## Dataowner/controller
+## Data owner/controller
 
 ## นิยามตาม CISSP 
 
