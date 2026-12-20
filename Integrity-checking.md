@@ -1,12 +1,8 @@
----
-layout: default
-title: Integrity Checking in Linux
----
 
 # Integrity Checking in Linux
 
-> **ผู้จัดทำ:** Ngeon (ngeon77)
-> **Student ID:** (ใส่รหัสนักศึกษา)
+> **ผู้จัดทำ:** Ngeonpetch Dechma (ngeon77)
+> **Student ID:** (6630250044)
 
 ## วัตถุประสงค์
 
