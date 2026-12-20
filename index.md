@@ -10,4 +10,4 @@
 
 ## 3. X’Mas & NY 2027 Card
 
-ลิงก์ส่งงาน: [steg](steg)
+ลิงก์ส่งงาน: [steg](Steg)
