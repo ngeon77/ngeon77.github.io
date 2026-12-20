@@ -63,4 +63,4 @@
 
 ## ภาพหลักฐานการทดลอง (Screenshot)
 
-![Integrity Checking in Linux](/img/integrity-checking.png)
+![Integrity Checking in Linux](/imgs/integrity-checking.png)
