@@ -7,5 +7,5 @@
 **ชื่อ:** เงินเพชร เดชมา
 **รหัสนิสิต:** 6630250044
 
-![Christmas card](card.png)
+![Christmas card](Card.png)
 
